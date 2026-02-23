@@ -1,0 +1,21 @@
+# Models
+*.pt
+*.onnx
+
+# Data & Evidence
+data/proof/
+data/objects/
+
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.streamlit/
+!src/
+
+# IDE
+.vscode/
+.idea/
+.gemini/
